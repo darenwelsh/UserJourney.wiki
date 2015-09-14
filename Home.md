@@ -12,5 +12,7 @@ global $hookLogFile;
         }
     }
     file_put_contents( $hookLogFile, "$event\n", FILE_APPEND );
+// print to browser console
+//      echo "<script>console.log( 'Debug Objects: " . $event . "' );</script>";
 }
 ```
